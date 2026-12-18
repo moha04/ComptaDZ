@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+dev-dist
+.env
+.env.*
+!.env.example
+*.local
+storage/ledger.json
+storage/ledger.json.tmp
+storage/documents/*
+!storage/documents/.gitkeep
+python/__pycache__
+.git
+.aistudio
+*.log

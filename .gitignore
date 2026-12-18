@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies & Build Outputs
+node_modules
+dist
+dist-ssr
+dev-dist
+python/__pycache__/
+
+# Secrets & Environment Files (never commit .env)
+.env
+.env.*
+!.env.example
+*.local
+
+# Local Persistent Data & Uploaded Documents
+storage/ledger.json
+storage/ledger.json.tmp
+storage/documents/*
+!storage/documents/.gitkeep
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

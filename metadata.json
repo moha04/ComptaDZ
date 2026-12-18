@@ -1,0 +1,11 @@
+{
+  "name": "ComptaDZ - Algerian SCF Expert",
+  "description": "An advanced accounting application compliant with Algerian commercial law and SCF, featuring AI-powered OCR, voice processing, and financial reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

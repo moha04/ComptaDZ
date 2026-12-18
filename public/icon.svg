@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0F172A"/>
+  <rect x="44" y="44" width="424" height="424" rx="72" fill="#4F46E5" fill-opacity="0.14" stroke="#6366F1" stroke-width="8"/>
+  <text x="256" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="184" fill="#FFFFFF" letter-spacing="-6">DZ</text>
+  <rect x="148" y="346" width="216" height="16" rx="8" fill="#6366F1"/>
+</svg>
