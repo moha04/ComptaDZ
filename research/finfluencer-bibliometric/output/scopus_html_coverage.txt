@@ -1,0 +1,7 @@
+files parsed            : 2
+rows parsed (raw)       : 298
+unique documents        : 149
+result-number range     : 201 .. 349
+reported total on page  : 349
+missing result numbers  : 200
+missing ranges          : 1-200

@@ -116,7 +116,7 @@ The `Doc_perspective` and `Data_type` fields are what let you write a substantiv
 
 | Stage | Source | n |
 |---|---|---|
-| Identified — S1 | Scopus | |
+| Identified — S1 (قبل فلترة نوع الوثيقة) | Scopus | **349** (مُتحقَّق 2026-12-21) |
 | Identified — S3 (sensitivity) | Scopus | |
 | Duplicates removed | — | |
 | Screened (title/abstract) | — | |
