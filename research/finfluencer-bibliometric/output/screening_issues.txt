@@ -1,0 +1,49 @@
+records                : 349
+duplicate titles       : 37 redundant rows (312 unique)
+missing year           : 31
+missing source         : 143
+suspect/short title    : 5
+
+manual review list:
+dup  #8    = Crypto-influencer liability
+dup  #24   = Clicks and Credibility Understanding Finfluencers’ Role in I
+dup  #50   = Financial Influencers Saw Double the Follower Growth Versus 
+dup  #69   = Are Finfluencers the Future of Financial Advice
+dup  #95   = Social Media and Retail Investing the Rise of Finfluencers
+dup  #96   = Market and Regulatory Implications of Social Identity Cohort
+dup  #108  = Exploring the Emergence of Finfluencers on Instagram Survey 
+dup  #129  = The Rise of the Finfluencer
+dup  #151  = Finfluencers and the reasonable retail investor
+dup  #156  = Database of Influencers Tweets in Cryptocurrency 2021 2023
+dup  #157  = Finfluencers
+dup  #161  = The Rise of the Finfluencer
+dup  #175  = Finfluencers in the Wild: A Call for Regulation Addressing t
+dup  #185  = Social media finfluencers: evidence from YouTube and cryptoc
+dup  #205  = Finfluencers as investment advisors - Time to rein them in?
+dup  #209  = Profiling cryptocurrency influencers with few-shot learning
+dup  #210  = Profiling Cryptocurrency Influencers with Sentence Transform
+dup  #211  = XLNet with data augmentation to profile cryptocurrency influ
+dup  #215  = Finfluencers: Opinion Makers or Opinion Followers?
+dup  #217  = Text Enrichment with Japanese Language to Profile Cryptocurr
+dup  #219  = Rise of ‘finfluencers’ sparks debate over influence and acco
+dup  #224  = Finance Influencers Outpace Other Industries in Subscriber G
+dup  #256  = Regulatory posture on social media advertising and finfluenc
+dup  #263  = Informed Investor Advisory: Finfluencers
+dup  #267  = Regulating finfluencers
+dup  #288  = AFM reminds ‘finfluencers’ of rules for online posts on inve
+dup  #302  = Inside the shady world of influencers promoting cryptocurren
+dup  #305  = The effect of tweets made by cryptocurrency opinion leaders 
+dup  #313  = More investors are betting on virtual influencers like Lil M
+titl #319  '2024' (source: 'Finfluencer Appeal Investing in the Age ')
+dup  #320  = 2024
+titl #320  '2024' (source: 'Social Media and Retail Investing the Ri')
+dup  #321  = 2024
+titl #321  '2024' (source: 'Finfluencers Consultation Report CR 08 2')
+dup  #322  = Finfluencers and Financial Futures A Study on Social Media S
+dup  #330  = Rise of the Finfluencers
+dup  #336  = Informed Investor Advisory Finfluencers
+dup  #340  = Are “finfluencers” Helping or Harming Investment Community?
+dup  #344  = Consultation Paper on Association of Sebi Registered Interme
+dup  #345  = Finfluencers in India New Paradigms of Financial Trust and A
+titl #346  '2025' (source: 'Finfluencers')
+titl #347  '2023' (source: 'Consultation Paper on Association of Seb')
