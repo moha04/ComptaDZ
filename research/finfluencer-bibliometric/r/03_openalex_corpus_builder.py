@@ -132,8 +132,13 @@ def abstract_from_inverted(inv):
 
 
 def source_of(rec):
+    """Return (display_name, openalex_id, type, issn_l, publisher)."""
     src = (rec.get("primary_location") or {}).get("source") or {}
-    return src.get("display_name") or "", src.get("id") or "", src.get("type") or ""
+    return (src.get("display_name") or "",
+            src.get("id") or "",
+            src.get("type") or "",
+            src.get("issn_l") or "",
+            src.get("host_organization_name") or "")
 
 
 def countries_of(rec):
@@ -262,7 +267,8 @@ def main():
 
     corpus_path = os.path.join(DATA, "openalex_corpus.csv")
     fields = ["openalex_id", "doi", "title", "year", "type", "cited_by_count", "source_id",
-              "source", "source_type", "authors", "countries", "keywords", "topics",
+              "source", "source_type", "issn", "publisher", "volume", "issue",
+              "pages_start", "pages_end", "authors", "countries", "keywords", "topics",
               "abstract", "references", "language"]
 
     if args.from_cache and os.path.exists(corpus_path):
@@ -274,7 +280,8 @@ def main():
         recs = harvest(args.mailto, args.api_key)
         corpus = []
         for r in recs:
-            sname, sid, stype = source_of(r)
+            sname, sid, stype, issn, publisher = source_of(r)
+            bib = r.get("biblio") or {}
             corpus.append({
                 "openalex_id": r.get("id", ""),
                 "doi": (r.get("doi") or "").replace("https://doi.org/", ""),
@@ -285,6 +292,12 @@ def main():
                 "source_id": sid,
                 "source": sname,
                 "source_type": stype,
+                "issn": issn,
+                "publisher": publisher,
+                "volume": bib.get("volume") or "",
+                "issue": bib.get("issue") or "",
+                "pages_start": bib.get("first_page") or "",
+                "pages_end": bib.get("last_page") or "",
                 "authors": "; ".join(a.get("author", {}).get("display_name", "")
                                      for a in (r.get("authorships") or [])),
                 "countries": "; ".join(countries_of(r)),

@@ -30,8 +30,23 @@ DATA    <- file.path(ROOT, "data")
 OUT     <- file.path(ROOT, "output")
 dir.create(OUT, showWarnings = FALSE, recursive = TRUE)
 
-csv_in  <- file.path(DATA, "scopus_final.csv")
-stopifnot(file.exists(csv_in))
+# Accept whichever corpus file exists, in order of preference:
+#   1. scopus_final.csv            - human-screened Scopus export (best)
+#   2. scopus_api_corpus.csv       - pulled from the Scopus API
+#   3. rebuilt_from_titles.csv     - reconstructed from titles
+#   4. full_dataset.csv            - OpenAlex corpus with resolved references
+candidates <- c("scopus_final.csv", "scopus_api_corpus.csv",
+                "rebuilt_from_titles.csv", "full_dataset.csv")
+csv_in <- NA_character_
+for (f in candidates) {
+  p <- file.path(DATA, f)
+  if (file.exists(p)) { csv_in <- p; break }
+}
+if (is.na(csv_in)) {
+  stop("No corpus found in ", DATA, ". Expected one of: ",
+       paste(candidates, collapse = ", "))
+}
+msg("corpus file: ", csv_in)
 
 msg <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n", sep = "")
 msg("Starting pipeline. R ", getRversion(), " | bibliometrix ", as.character(packageVersion("bibliometrix")))
